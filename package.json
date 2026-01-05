@@ -1,0 +1,20 @@
+{
+  "name": "spa-lab-summative",
+  "version": "1.0.0",
+  "description": "Wordly, an online language learning platform, wants to improve its user experience by providing an interactive dictionary feature. This feature will allow users to search for words, view their definitions, and save their favorite terms for future reference—all on a single page without refreshing. The goal is to create a fast, user-friendly, and dynamic dictionary interface that integrates seamlessly with Wordly’s language tools.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abbykerry/SPA-lab-summative.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abbykerry/SPA-lab-summative/issues"
+  },
+  "homepage": "https://github.com/abbykerry/SPA-lab-summative#readme"
+}

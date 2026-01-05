@@ -16,7 +16,7 @@ let synonymsDisplay = document.getElementById("synonyms");
 let audioDisplay = document.getElementById("audio");
 
 // If these placeholders don't exist in HTML, create them dynamically
-if (!pronunciationDisplay) {
+if (!pronunciationDisplay) { //if pronunciation display does not exist
   pronunciationDisplay = document.createElement("p");
   pronunciationDisplay.id = "pronunciation";
   document.getElementById("results").appendChild(pronunciationDisplay);
@@ -53,7 +53,7 @@ form.addEventListener("submit", async function (event) {
 
   // If the input is empty, show a message and stop
   if (searchedWord === "") {
-    wordDisplay.textContent = "";
+    //wordDisplay.textContent = "";
     definitionDisplay.textContent = "Please enter a word.";
     return;
   }
@@ -68,7 +68,7 @@ form.addEventListener("submit", async function (event) {
 
     // If the word does not exist, the API responds with an error
     if (!response.ok) {
-      throw new Error("Word not found");
+      throw new Error("Word not found"); //this throw new Error part stops the code immediately if the repsonse does not exist, and skips to the catch block to handle the error
     }
 
     // Convert the response to JavaScript data
